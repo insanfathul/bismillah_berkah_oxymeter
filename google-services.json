@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "51047914058",
+    "project_id": "pulse-oxymeter-524bf",
+    "storage_bucket": "pulse-oxymeter-524bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:51047914058:android:a904f2059dd064e95624b3",
+        "android_client_info": {
+          "package_name": "com.example.bismillah_berkah_oxymeter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIQJuuUNtVVvBW1STKE7l5GnmhpUS2_0s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
